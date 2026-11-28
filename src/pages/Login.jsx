@@ -66,7 +66,7 @@ export default function Login() {
         </h1>
 
         <img
-          src="/src/assets/logo/main-logo-rbg.png"
+          src="../assets/logo/main-logo-rbg.png"
           alt="StudySathi"
           className="w-44"
         />

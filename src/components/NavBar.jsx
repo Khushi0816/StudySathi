@@ -2,7 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 
 export default function Navbar({ onProfileClick }) {
-  const logoUrl = `/src/assets/logo/v-logo-main.png`;
+  const logoUrl = `../assets/logo/v-logo-main.png`;
 
   const today = new Date().toLocaleDateString("en-GB", {
     day: "2-digit",
@@ -35,7 +35,7 @@ export default function Navbar({ onProfileClick }) {
             className="h-12 w-12 rounded-full bg-white/10 flex items-center justify-center cursor-pointer"
             onClick={onProfileClick}
           >
-            <span className="text-base text-white/90"><img src="src/assets/logo/profile .png"/></span>
+            <span className="text-base text-white/90"><img src="../assets/logo/profile .png"/></span>
           </div>
 
           <span className="text-white/70 text-sm font-medium">
