@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
+import mainLogo from "../assets/logo/main-logo-rbg.png";
 
 export default function Login() {
   const navigate = useNavigate();
@@ -66,7 +67,7 @@ export default function Login() {
         </h1>
 
         <img
-          src="../assets/logo/main-logo-rbg.png"
+          src={mainLogo}
           alt="StudySathi"
           className="w-44"
         />
